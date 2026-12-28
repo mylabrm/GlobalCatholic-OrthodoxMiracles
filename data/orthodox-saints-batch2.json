@@ -1,0 +1,62 @@
+[
+  {
+    "id": "mount-athos-icons",
+    "status": "orthodox",
+    "type": "marian",
+    "country": "Greece",
+    "region": "Mount Athos",
+    "year": 980,
+    "decade": "980s",
+    "century": "10th Century",
+    "famous": true,
+    "recent": false,
+    "lat": 40.1586,
+    "lng": 24.3264,
+    "address": "Monastic Republic of Mount Athos, Karyes 630 86, Greece",
+    "travelNote": "Requires a Diamonitirion permit and ferry from Ouranoupoli; men-only entry per monastic rules.",
+    "images": ["images/athos-icons.jpg"],
+    "url": "https://www.monasticrepublic.com/en/wonderworking-icons",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Mount+Athos+miraculous+icons",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Mount+Athos+miraculous+icons",
+    "title": {
+      "en": "Wonderworking Icons of Mount Athos",
+      "ml": "ആത്തോസ് മലയിലെ അത്ഭുത ചിത്രങ്ങൾ",
+      "fr": "Icônes miraculeuses du Mont Athos"
+    },
+    "desc": {
+      "en": "Monasteries of Mount Athos preserve celebrated Orthodox icons—such as Axion Estin, Portaitissa, and Tricherousa—associated with centuries of reported miracles.",
+      "ml": "ആത്തോസ് മലയിലെ ആശ്രമങ്ങളിൽ നൂറ്റാണ്ടുകളായി അത്ഭുതങ്ങളുമായി ബന്ധപ്പെട്ട് വണങ്ങപ്പെടുന്ന ഓർത്തഡോക്സ് ചിത്രങ്ങൾ.",
+      "fr": "Les monastères du Mont Athos conservent des icônes orthodoxes vénérées pour des miracles séculaires."
+    }
+  },
+  {
+    "id": "st-nektarios-aegina",
+    "status": "orthodox",
+    "type": "saint",
+    "country": "Greece",
+    "region": "Aegina",
+    "year": 1920,
+    "decade": "1920s",
+    "century": "20th Century",
+    "famous": true,
+    "recent": true,
+    "lat": 37.7453,
+    "lng": 23.4892,
+    "address": "Monastery of Saint Nektarios, Aegina 180 10, Greece",
+    "travelNote": "Ferry from Piraeus (Athens) to Aegina island, then taxi or bus to the monastery.",
+    "images": ["images/st-nektarios.jpg"],
+    "url": "https://www.livesofthesaintscalendar.com/saints",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Saint+Nektarios+Aegina+miracles",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Saint+Nektarios+Aegina+miracles",
+    "title": {
+      "en": "Saint Nektarios of Aegina — Intercessions",
+      "ml": "വിശുദ്ധ നെക്ടേറിയോസ് — മധ്യസ്ഥ അത്ഭുതങ്ങൾ",
+      "fr": "Saint Nectaire d'Égine — Intercessions"
+    },
+    "desc": {
+      "en": "Modern Orthodox bishop and saint whose relics at Aegina draw pilgrims reporting healings and answered prayers.",
+      "ml": "രോഗശാന്തി പ്രാർത്ഥനകളിലൂടെ പ്രശസ്തനായ ആധുനിക ഓർത്തഡോക്സ് വിശുദ്ധൻ.",
+      "fr": "Évêque orthodoxe moderne dont les reliques à Égine attirent de nombreux pèlerins."
+    }
+  }
+]
