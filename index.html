@@ -216,16 +216,44 @@
       }).join('') || '<p>No miracles match your current filters.</p>';
     }
 
-    fetch('miracles.json')
-      .then(r => r.json())
-      .then(data => {
-        MIRACLES = data;
-        const countries = [...new Set(data.map(m => m.country))].sort();
+        async function loadMiracles() {
+      const grid = document.getElementById('grid');
+      try {
+        const res = await fetch('data/manifest.json');
+        const manifest = await res.json();
+        const files = Array.isArray(manifest.files) ? manifest.files : ['miracles.json'];
+
+        const chunks = await Promise.all(
+          files.map(async (path) => {
+            const url = path.startsWith('http') || path.startsWith('/') ? path : `data/${path}`;
+            const r = await fetch(url);
+            if (!r.ok) throw new Error(`Failed ${url}`);
+            return r.json();
+          })
+        );
+
+        const byId = new Map();
+        chunks.flat().forEach((item) => {
+          if (item && item.id) byId.set(item.id, item);
+        });
+        MIRACLES = Array.from(byId.values());
+
+        const countries = [...new Set(MIRACLES.map((m) => m.country))].sort();
         const sel = document.getElementById('country');
-        countries.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o); });
+        sel.innerHTML = '<option value="">All Countries</option>';
+        countries.forEach((c) => {
+          const o = document.createElement('option');
+          o.value = c;
+          o.textContent = c;
+          sel.appendChild(o);
+        });
         render();
-      })
-      .catch(() => { document.getElementById('grid').textContent = 'Could not load miracles.json. Make sure both files are in the same folder on GitHub/Cloudflare.'; });
-  </script>
+      } catch (err) {
+        grid.textContent = 'Could not load miracle JSON files. Check data/manifest.json and file paths.';
+      }
+    }
+    loadMiracles();
+
+    </script>
 </body>
 </html>
