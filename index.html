@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Catholic & Orthodox Miracles Directory</title>
+  <meta name="description" content="Explore approved and reported Catholic and Orthodox miracles worldwide including Eucharistic miracles, Marian apparitions (Vallarpadam, Fátima, Lourdes, Vailankanni), and Saint intercession miracles with photos, directions, and news links." />
+  <style>
+    :root {
+      --bg: #faf6ef;
+      --surface: #ffffff;
+      --navy: #162447;
+      --gold: #b8913b;
+      --text: #1f2430;
+      --muted: #5a6070;
+      --border: #e5dccb;
+      --eucharist: #8b1e24;
+      --marian: #1d4e89;
+      --saint: #2d6a4f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    header { background: linear-gradient(135deg, #101b37, var(--navy)); color: #fff; padding: 1.25rem 1rem 1.75rem; border-bottom: 4px solid var(--gold); }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+    .lang-toggle button { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 0.35rem 0.7rem; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 0.85rem; }
+    .lang-toggle button.active { background: var(--gold); color: #101b37; border-color: var(--gold); }
+    h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.02em; }
+    header p { color: #dce3f2; margin-top: 0.3rem; max-width: 780px; }
+    .controls { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1rem; margin: -1.1rem auto 1.25rem; box-shadow: 0 8px 24px rgba(22,36,71,0.08); display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.75rem; }
+    .controls input, .controls select, .btn-gps { padding: 0.65rem 0.8rem; border: 1px solid #d5cab6; border-radius: 10px; font-size: 0.92rem; background: #fff; color: var(--text); }
+    .btn-gps { background: var(--navy); color: #fff; border: none; font-weight: 600; cursor: pointer; }
+    .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .tabs button { padding: 0.45rem 0.9rem; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); cursor: pointer; font-weight: 600; color: var(--navy); }
+    .tabs button.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 1.15rem; margin-bottom: 2rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 14px rgba(22,36,71,0.05); }
+    .card-img-wrap { position: relative; height: 200px; background: #e8e0d0; overflow: hidden; }
+    .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge-row { position: absolute; top: 0.65rem; left: 0.65rem; display: flex; gap: 0.35rem; flex-wrap: wrap; }
+    .badge { padding: 0.22rem 0.55rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; color: #fff; text-transform: uppercase; }
+    .b-eucharist { background: var(--eucharist); }
+    .b-marian { background: var(--marian); }
+    .b-saint { background: var(--saint); }
+    .b-status { background: rgba(16,27,55,0.86); }
+    .card-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .card h3 { font-size: 1.1rem; color: var(--navy); }
+    .meta { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+    .desc { font-size: 0.9rem; color: #2f3440; }
+    .travel { font-size: 0.8rem; background: #f6f2ea; padding: 0.5rem 0.65rem; border-radius: 8px; border-left: 3px solid var(--gold); }
+    .links { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: auto; padding-top: 0.6rem; }
+    .links a { text-decoration: none; font-size: 0.78rem; font-weight: 600; padding: 0.35rem 0.6rem; border-radius: 7px; border: 1px solid var(--border); color: var(--navy); background: #faf7f2; }
+    .links a:hover { background: var(--navy); color: #fff; }
+    .refs { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; margin: 1.5rem 0 2.5rem; font-size: 0.88rem; }
+    .refs a { color: var(--marian); }
+    footer { text-align: center; padding: 1.5rem; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <strong style="color:#f0d48a;">✝ Global Miracles Directory</strong>
+        <div class="lang-toggle" aria-label="Language selector">
+          <button class="active" onclick="setLang('en', this)">English</button>
+          <button onclick="setLang('ml', this)">മലയാളം</button>
+          <button onclick="setLang('fr', this)">Français</button>
+        </div>
+      </div>
+      <h1 id="ui-title">Catholic & Orthodox Miracles Worldwide</h1>
+      <p id="ui-subtitle">Explore approved and reported Eucharistic miracles, Marian apparitions, and Saint intercession miracles with photos, directions, travel options, and reference links.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="q" type="search" placeholder="Search miracles, cities, Kerala, Italy..." oninput="render()" />
+      <select id="country" onchange="render()"><option value="">All Countries</option></select>
+      <select id="type" onchange="render()">
+        <option value="">All Miracle Types</option>
+        <option value="eucharist">Holy Eucharist</option>
+        <option value="marian">Marian Apparition</option>
+        <option value="saint">Saint Intercession</option>
+      </select>
+      <select id="status" onchange="render()">
+        <option value="">All Approval Status</option>
+        <option value="catholic">Catholic Approved</option>
+        <option value="orthodox">Orthodox Approved</option>
+        <option value="both">Both Catholic & Orthodox</option>
+        <option value="reported">Reported / Under Review</option>
+      </select>
+      <button class="btn-gps" onclick="useGPS()">📍 Use My Location</button>
+    </section>
+
+    <div class="tabs">
+      <button class="active" onclick="setSort('famous', this)" id="tab-famous">Most Famous</button>
+      <button onclick="setSort('recent', this)" id="tab-recent">Most Recent</button>
+      <button onclick="setSort('nearest', this)" id="tab-nearest">Nearest to Me</button>
+      <button onclick="setSort('all', this)" id="tab-all">All Listed</button>
+    </div>
+
+    <div id="grid" class="grid">Loading miracles...</div>
+
+    <section class="refs">
+      <strong>Primary References & Official Archives:</strong>
+      <ul style="margin:0.5rem 0 0 1.25rem; display:grid; gap:0.25rem;">
+        <li><a href="https://www.miracolieucaristici.org/en/liste/list.html" target="_blank" rel="noopener">International Exhibition of Eucharistic Miracles (Bl. / St. Carlo Acutis)</a></li>
+        <li><a href="https://www.carloacutis.com/en/association/mostra-miracoli-eucaristici" target="_blank" rel="noopener">Carlo Acutis Association — Eucharistic Miracles</a></li>
+        <li><a href="https://www.google.com/search?q=saint+of+the+day" target="_blank" rel="noopener">Saint of the Day Search</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Global Catholic & Orthodox Miracles Directory · Hosted via GitHub & Cloudflare</footer>
+
+  <script>
+    let MIRACLES = [];
+    let lang = 'en';
+    let sortMode = 'famous';
+    let userLat = 43.0896, userLng = -79.0849; // Default: Niagara Falls, ON
+
+    const UI = {
+      en: {
+        title: 'Catholic & Orthodox Miracles Worldwide',
+        subtitle: 'Explore approved and reported Eucharistic miracles, Marian apparitions, and Saint intercession miracles with photos, directions, travel options, and reference links.',
+        dir: 'Directions', incident: 'Incident Page', news: 'News Reports', video: 'YouTube'
+      },
+      ml: {
+        title: 'ആഗോള കത്തോലിക്കാ & ഓർത്തഡോക്സ് അത്ഭുതങ്ങൾ',
+        subtitle: 'ലോകമെമ്പാടുമുള്ള ദിവ്യകാരുണ്യ അത്ഭുതങ്ങൾ, മാതാവിന്റെ പ്രത്യക്ഷീകരണങ്ങൾ, വിശുദ്ധരുടെ മധ്യസ്ഥതയിലുള്ള അത്ഭുതങ്ങൾ എന്നിവ ഫോട്ടോകളും വഴികളും വാർത്താ ലിങ്കുകളും സഹിതം കാണാം.',
+        dir: 'വഴി', incident: 'വിശദാംശങ്ങൾ', news: 'വാർത്തകൾ', video: 'യൂട്യൂബ്'
+      },
+      fr: {
+        title: 'Miracles Catholiques & Orthodoxes dans le Monde',
+        subtitle: 'Découvrez les miracles eucharistiques, apparitions mariales et miracles par intercession des saints avec photos, itinéraires et liens d’actualités.',
+        dir: 'Itinéraire', incident: 'Page officielle', news: 'Actualités', video: 'YouTube'
+      }
+    };
+
+    const fallbackImg = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#162447"/><text x="50%" y="52%" text-anchor="middle" fill="#f0d48a" font-size="64">✝</text></svg>`
+    );
+
+    function haversine(lat1, lon1, lat2, lon2) {
+      const R = 6371, dLat = (lat2-lat1)*Math.PI/180, dLon = (lon2-lon1)*Math.PI/180;
+      const a = Math.sin(dLat/2)**2 + Math.cos(lat1*Math.PI/180)*Math.cos(lat2*Math.PI/180)*Math.sin(dLon/2)**2;
+      return Math.round(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a)));
+    }
+
+    function setLang(l, btn) {
+      lang = l;
+      document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('ui-title').textContent = UI[l].title;
+      document.getElementById('ui-subtitle').textContent = UI[l].subtitle;
+      render();
+    }
+
+    function setSort(mode, btn) {
+      sortMode = mode;
+      document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      render();
+    }
+
+    function useGPS() {
+      if (!navigator.geolocation) return alert('GPS not supported in this browser.');
+      navigator.geolocation.getCurrentPosition(pos => {
+        userLat = pos.coords.latitude; userLng = pos.coords.longitude;
+        setSort('nearest', document.getElementById('tab-nearest'));
+      }, () => alert('Location permission denied. Using Niagara Falls, ON as default.'));
+    }
+
+    function render() {
+      const q = document.getElementById('q').value.toLowerCase();
+      const country = document.getElementById('country').value;
+      const type = document.getElementById('type').value;
+      const status = document.getElementById('status').value;
+
+      let list = MIRACLES.filter(m => {
+        const hay = `${m.title.en} ${m.title.ml} ${m.title.fr} ${m.country} ${m.region} ${m.address} ${m.year}`.toLowerCase();
+        return (!q || hay.includes(q)) && (!country || m.country === country) && (!type || m.type === type) && (!status || m.status === status);
+      });
+
+      list = list.map(m => ({ ...m, dist: haversine(userLat, userLng, m.lat, m.lng) }));
+      if (sortMode === 'famous') list.sort((a,b) => (b.famous - a.famous) || (a.year - b.year));
+      if (sortMode === 'recent') list.sort((a,b) => b.year - a.year);
+      if (sortMode === 'nearest') list.sort((a,b) => a.dist - b.dist);
+
+      const t = UI[lang];
+      document.getElementById('grid').innerHTML = list.map(m => {
+        const img = (m.images && m.images[0]) ? m.images[0] : fallbackImg;
+        const mapUrl = `https://www.google.com/maps/dir/?api=1&origin=${userLat},${userLng}&destination=${encodeURIComponent(m.address)}`;
+        return `
+        <article class="card">
+          <div class="card-img-wrap">
+            <img src="${img}" alt="${m.title[lang] || m.title.en}" loading="lazy" onerror="this.src='${fallbackImg}'" />
+            <div class="badge-row">
+              <span class="badge b-${m.type}">${m.type}</span>
+              <span class="badge b-status">${m.status}</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>${m.title[lang] || m.title.en}</h3>
+            <div class="meta">${m.region}, ${m.country} · ${m.year} (${m.century}) · ~${m.dist.toLocaleString()} km</div>
+            <p class="desc">${m.desc[lang] || m.desc.en}</p>
+            <div class="travel"><strong>📍</strong> ${m.address}<br/><strong>✈/🚗</strong> ${m.travelNote}</div>
+            <div class="links">
+              <a href="${mapUrl}" target="_blank" rel="noopener">🧭 ${t.dir}</a>
+              <a href="${m.url}" target="_blank" rel="noopener">🌐 ${t.incident}</a>
+              <a href="${m.newsUrl}" target="_blank" rel="noopener">📰 ${t.news}</a>
+              <a href="${m.youtubeUrl}" target="_blank" rel="noopener">▶️ ${t.video}</a>
+            </div>
+          </div>
+        </article>`;
+      }).join('') || '<p>No miracles match your current filters.</p>';
+    }
+
+    fetch('miracles.json')
+      .then(r => r.json())
+      .then(data => {
+        MIRACLES = data;
+        const countries = [...new Set(data.map(m => m.country))].sort();
+        const sel = document.getElementById('country');
+        countries.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o); });
+        render();
+      })
+      .catch(() => { document.getElementById('grid').textContent = 'Could not load miracles.json. Make sure both files are in the same folder on GitHub/Cloudflare.'; });
+  </script>
+</body>
+</html>
