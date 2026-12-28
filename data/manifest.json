@@ -1,7 +1,9 @@
+
 {
   "files": [
-    "../miracles.json",
+    "miracles.json",
     "marian-batch2.json",
     "orthodox-saints-batch2.json"
   ]
 }
+
