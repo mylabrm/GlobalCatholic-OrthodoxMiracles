@@ -1,0 +1,242 @@
+[
+  {
+    "id": "guadalupe-mexico",
+    "status": "catholic",
+    "type": "marian",
+    "country": "Mexico",
+    "region": "Mexico City",
+    "year": 1531,
+    "decade": "1530s",
+    "century": "16th Century",
+    "famous": true,
+    "recent": false,
+    "lat": 19.4847,
+    "lng": -99.1176,
+    "address": "Basilica of Our Lady of Guadalupe, Plaza de las Américas 1, 07050 Ciudad de México, Mexico",
+    "travelNote": "Reachable by Mexico City Metro (La Villa-Basílica) and road.",
+    "images": ["images/guadalupe.jpg"],
+    "url": "https://en.wikipedia.org/wiki/List_of_Marian_apparitions",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Our+Lady+of+Guadalupe+tilma+miracle",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Our+Lady+of+Guadalupe+miracle",
+    "title": {
+      "en": "Our Lady of Guadalupe (Tepeyac)",
+      "ml": "ഗ്വാഡലൂപ്പിലെ മാതാവ്",
+      "fr": "Notre-Dame de Guadalupe"
+    },
+    "desc": {
+      "en": "In December 1531, the Virgin Mary appeared to St. Juan Diego on Tepeyac Hill, leaving an enduring image on his tilma.",
+      "ml": "1531 ഡിസംബറിൽ വിശുദ്ധ ജുവാൻ ദിയേഗോയ്ക്ക് മാതാവ് പ്രത്യക്ഷപ്പെട്ട സംഭവം.",
+      "fr": "En décembre 1531, apparition de la Vierge Marie à saint Juan Diego sur la colline de Tepeyac."
+    }
+  },
+  {
+    "id": "miraculous-medal-paris",
+    "status": "catholic",
+    "type": "marian",
+    "country": "France",
+    "region": "Paris",
+    "year": 1830,
+    "decade": "1830s",
+    "century": "19th Century",
+    "famous": true,
+    "recent": false,
+    "lat": 48.8506,
+    "lng": 2.3237,
+    "address": "Chapel of Our Lady of the Miraculous Medal, 140 Rue du Bac, 75007 Paris, France",
+    "travelNote": "Reachable by Paris Métro (Sèvres-Babylone) and walking.",
+    "images": ["images/rue-du-bac.jpg"],
+    "url": "https://en.wikipedia.org/wiki/List_of_Marian_apparitions",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Miraculous+Medal+Paris+Catherine+Laboure",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Chapel+of+Our+Lady+of+the+Miraculous+Medal",
+    "title": {
+      "en": "Our Lady of the Miraculous Medal",
+      "ml": "അത്ഭുത മെഡൽ മാതാവ് (പാരീസ്)",
+      "fr": "Notre-Dame de la Médaille Miraculeuse"
+    },
+    "desc": {
+      "en": "Apparitions to St. Catherine Labouré in 1830 in Paris, inspiring the Miraculous Medal devotion.",
+      "ml": "1830-ൽ പാരീസിൽ വിശുദ്ധ കാതറിൻ ലബോറയ്ക്ക് ലഭിച്ച മാതാവിന്റെ പ്രത്യക്ഷീകരണങ്ങൾ.",
+      "fr": "Apparitions à sainte Catherine Labouré en 1830 à Paris, à l'origine de la Médaille miraculeuse."
+    }
+  },
+  {
+    "id": "la-salette-france",
+    "status": "catholic",
+    "type": "marian",
+    "country": "France",
+    "region": "Isère",
+    "year": 1846,
+    "decade": "1840s",
+    "century": "19th Century",
+    "famous": true,
+    "recent": false,
+    "lat": 44.8594,
+    "lng": 5.9754,
+    "address": "Sanctuary of Our Lady of La Salette, 38970 La Salette-Fallavaux, France",
+    "travelNote": "Mountain road access from Grenoble (~80 km); seasonal snow/winter closures possible.",
+    "images": ["images/la-salette.jpg"],
+    "url": "https://en.wikipedia.org/wiki/List_of_Marian_apparitions",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Our+Lady+of+La+Salette+apparition",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Our+Lady+of+La+Salette",
+    "title": {
+      "en": "Our Lady of La Salette",
+      "ml": "ലാ സലേത്ത് മാതാവ്",
+      "fr": "Notre-Dame de La Salette"
+    },
+    "desc": {
+      "en": "Apparition on September 19, 1846 to Mélanie Calvat and Maximin Giraud in the French Alps.",
+      "ml": "1846 സെപ്റ്റംബർ 19-ന് ഫ്രഞ്ച് ആൽപ്സിൽ മാതാവ് പ്രത്യക്ഷപ്പെട്ടതായി അംഗീകരിക്കപ്പെട്ട സംഭവം.",
+      "fr": "Apparition du 19 septembre 1846 à Mélanie Calvat et Maximin Giraud dans les Alpes."
+    }
+  },
+  {
+    "id": "pontmain-france",
+    "status": "catholic",
+    "type": "marian",
+    "country": "France",
+    "region": "Mayenne",
+    "year": 1871,
+    "decade": "1870s",
+    "century": "19th Century",
+    "famous": false,
+    "recent": false,
+    "lat": 48.4366,
+    "lng": -1.0589,
+    "address": "Basilica of Our Lady of Pontmain, Place de la Basilique, 53220 Pontmain, France",
+    "travelNote": "Reachable by road from Rennes or Laval.",
+    "images": ["images/pontmain.jpg"],
+    "url": "https://en.wikipedia.org/wiki/List_of_Marian_apparitions",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Our+Lady+of+Pontmain",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Our+Lady+of+Pontmain",
+    "title": {
+      "en": "Our Lady of Pontmain",
+      "ml": "പോണ്ട്മെയ്ൻ മാതാവ്",
+      "fr": "Notre-Dame de Pontmain"
+    },
+    "desc": {
+      "en": "Evening Marian apparition reported by children in January 1871 during the Franco-Prussian War.",
+      "ml": "1871 ജനുവരിയിൽ ഫ്രാൻസിലെ പോണ്ട്മെയ്നിൽ റിപ്പോർട്ട് ചെയ്യപ്പെട്ട മാതാവിന്റെ പ്രത്യക്ഷീകരണം.",
+      "fr": "Apparition mariale du soir en janvier 1871 à Pontmain pendant la guerre franco-allemande."
+    }
+  },
+  {
+    "id": "gietrzwald-poland",
+    "status": "catholic",
+    "type": "marian",
+    "country": "Poland",
+    "region": "Warmia-Masuria",
+    "year": 1877,
+    "decade": "1870s",
+    "century": "19th Century",
+    "famous": true,
+    "recent": false,
+    "lat": 53.7436,
+    "lng": 20.1458,
+    "address": "Sanctuary of Our Lady of Gietrzwałd, Klasztorna 2, 11-036 Gietrzwałd, Poland",
+    "travelNote": "Reachable by road or rail from Olsztyn (~20 km).",
+    "images": ["images/gietrzwald.jpg"],
+    "url": "https://en.wikipedia.org/wiki/List_of_Marian_apparitions",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Gietrzwald+Marian+apparition",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Gietrzwald+Marian+apparition",
+    "title": {
+      "en": "Our Lady of Gietrzwałd",
+      "ml": "ഗിയേറ്റ്‌സ്വാൾഡ് മാതാവ് (പോളണ്ട്)",
+      "fr": "Notre-Dame de Gietrzwałd"
+    },
+    "desc": {
+      "en": "Church-approved 1877 Marian apparitions in northern Poland where Mary spoke in Polish.",
+      "ml": "1877-ൽ പോളണ്ടിൽ സഭ അംഗീകരിച്ച മാതാവിന്റെ പ്രത്യക്ഷീകരണം.",
+      "fr": "Apparitions mariales reconnues de 1877 en Pologne, où Marie s'adressa en polonais."
+    }
+  },
+  {
+    "id": "knock-ireland",
+    "status": "catholic",
+    "type": "marian",
+    "country": "Ireland",
+    "region": "County Mayo",
+    "year": 1879,
+    "decade": "1870s",
+    "century": "19th Century",
+    "famous": true,
+    "recent": false,
+    "lat": 53.7931,
+    "lng": -8.9186,
+    "address": "Knock Shrine, Main St, Knock, Co. Mayo, F12 Y8V2, Ireland",
+    "travelNote": "Near Ireland West Airport Knock (NOC) and N17 road.",
+    "images": ["images/knock.jpg"],
+    "url": "https://www.britannica.com/topic/Marian-apparition",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Knock+Shrine+apparition+Ireland",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Knock+Shrine+apparition+Ireland",
+    "title": {
+      "en": "Our Lady of Knock",
+      "ml": "നോക്ക് മാതാവ് (അയർലൻഡ്)",
+      "fr": "Notre-Dame de Knock"
+    },
+    "desc": {
+      "en": "August 21, 1879 apparition witnessed by villagers at the gable wall of Knock parish church in Ireland.",
+      "ml": "1879 ഓഗസ്റ്റ് 21-ന് അയർലൻഡിലെ നോക്ക് പള്ളിയിൽ റിപ്പോർട്ട് ചെയ്യപ്പെട്ട പ്രത്യക്ഷീകരണം.",
+      "fr": "Apparition du 21 août 1879 observée par des paroissiens à Knock, en Irlande."
+    }
+  },
+  {
+    "id": "banneux-belgium",
+    "status": "catholic",
+    "type": "marian",
+    "country": "Belgium",
+    "region": "Liège",
+    "year": 1933,
+    "decade": "1930s",
+    "century": "20th Century",
+    "famous": false,
+    "recent": false,
+    "lat": 50.5335,
+    "lng": 5.7573,
+    "address": "Sanctuary of Our Lady of Banneux, Rue de l'Esplanade 57, 4141 Sprimont, Belgium",
+    "travelNote": "Reachable by road from Liège (~25 km).",
+    "images": ["images/banneux.jpg"],
+    "url": "https://en.wikipedia.org/wiki/List_of_Marian_apparitions",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Banneux+Virgin+of+the+Poor",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Banneux+Virgin+of+the+Poor",
+    "title": {
+      "en": "Our Lady of Banneux (Virgin of the Poor)",
+      "ml": "ബന്നൂക്സ് മാതാവ് (ബെൽജിയം)",
+      "fr": "Notre-Dame de Banneux (Vierge des Pauvres)"
+    },
+    "desc": {
+      "en": "Apparitions in 1933 to Mariette Beco in Banneux, Belgium, approved by the Church in 1949.",
+      "ml": "1933-ൽ ബെൽജിയത്തിലെ ബന്നൂക്സിൽ മാരിയറ്റ് ബെക്കോയ്ക്ക് ലഭിച്ച പ്രത്യക്ഷീകരണം.",
+      "fr": "Apparitions de 1933 à Mariette Beco à Banneux, reconnues en 1949."
+    }
+  },
+  {
+    "id": "kibeho-rwanda",
+    "status": "catholic",
+    "type": "marian",
+    "country": "Rwanda",
+    "region": "Southern Province",
+    "year": 1981,
+    "decade": "1980s",
+    "century": "20th Century",
+    "famous": true,
+    "recent": false,
+    "lat": -2.6489,
+    "lng": 29.5553,
+    "address": "Shrine of Our Lady of Kibeho, Nyaruguru District, Rwanda",
+    "travelNote": "Reachable by paved highway from Kigali (~130–150 km).",
+    "images": ["images/kibeho.jpg"],
+    "url": "https://www.britannica.com/topic/Marian-apparition",
+    "newsUrl": "https://www.google.com/search?tbm=nws&q=Our+Lady+of+Kibeho+Rwanda",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Our+Lady+of+Kibeho+Rwanda",
+    "title": {
+      "en": "Our Lady of Kibeho",
+      "ml": "കിബെഹോ മാതാവ് (റുവാണ്ട)",
+      "fr": "Notre-Dame de Kibeho"
+    },
+    "desc": {
+      "en": "Apparitions between 1981 and 1989 to three students in Kibeho, Rwanda; the only Church-approved Marian apparitions in Africa.",
+      "ml": "1981–1989 കാലഘട്ടത്തിൽ റുവാണ്ടയിലെ കിബെഹോയിൽ സഭ അംഗീകരിച്ച മാതാവിന്റെ പ്രത്യക്ഷീകരണം.",
+      "fr": "Apparitions de 1981 à 1989 à Kibeho, seules apparitions mariales reconnues en Afrique."
+    }
+  }
+]
